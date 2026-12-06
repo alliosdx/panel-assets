@@ -1,0 +1,4 @@
+# Store these files byte for byte. The panel verifies downloads against a
+# SHA-256 recorded in manifest.json, and any line-ending conversion would
+# change the bytes and make the checksum fail.
+* -text
