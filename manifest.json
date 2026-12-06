@@ -1,8 +1,8 @@
 {
   "release": {
     "version": "2026.06.06.1",
-    "url": "https://github.com/alliosdx/panel-assets/releases/latest/download/SDXPanel.exe",
-    "sha256": "60079091fc3438b7d6982bf874cf2291926dd98ba34e4db9c7b9334bfa7b2680"
+    "url": "https://github.com/alliosdx/panel-assets/releases/latest/download/SDX%20Panel.exe",
+    "sha256": "e2230a7ab18b7383a96034143234ec09d70f151d56c644bc8dc60b55a1800903"
   },
   "os": {
     "version": "2026.06.06.1",
@@ -10,8 +10,8 @@
     "sha256": "7161a43b82871e40f1f6037ff780287858641e173df112438aa4371b00880eef"
   },
   "links": {
-    "sdx10": "",
-    "sdx11": "",
-    "password": ""
+    "sdx10": "https://drive.google.com/file/d/1DwANIjfnZJIYZYFJvUp3vdMJ9a_5mE03/view?usp=drive_link",
+    "sdx11": "https://drive.google.com/file/d/1WtgvrXcQzZvcdJ3HYM1urmf0jaDStSkU/view?usp=drive_link",
+    "password": "123"
   }
 }
