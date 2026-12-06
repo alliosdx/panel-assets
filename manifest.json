@@ -1,0 +1,17 @@
+{
+  "release": {
+    "version": "2026.06.06.1",
+    "url": "https://github.com/alliosdx/panel-assets/releases/latest/download/SDXPanel.exe",
+    "sha256": "1f335d4c6c428203ce140566d1ae676b135c7a23957eb36c268f3a247a766dac"
+  },
+  "setup": {
+    "version": "2026.06.06.1",
+    "url": "https://raw.githubusercontent.com/alliosdx/panel-assets/main/apply.ps1",
+    "sha256": "1820e8b52ecc03c5e44fd202db0b2f18b5c8564c9450c6a83509b57fc3179d27"
+  },
+  "links": {
+    "win10": "",
+    "win11": "",
+    "password": ""
+  }
+}
